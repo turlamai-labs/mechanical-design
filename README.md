@@ -44,5 +44,5 @@ python3 -m http.server 8765 --directory docs
 
 - 2026-12-13 立项：完成定位、全书目录与仓库骨架；正文待写。
 - 与《硬件设计入门》共用 CAN 温度采集节点作为实战载体：那边画出原理图，这边设计出外壳。
-- 自定义域名 `mechanicals.jrtx.site`（CNAME 指向 `turlamai.github.io`），DNS 由作者配置后生效。
+- 自定义域名 `mechanical-design.jrtx.site`（CNAME 指向 `turlamai.github.io`），DNS 由作者配置后生效。
 - 尚未接入 Folio 出版流程，暂以单文件书站维护；迁移时沿用家族方案。
