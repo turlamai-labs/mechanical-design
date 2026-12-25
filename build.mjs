@@ -185,7 +185,7 @@ const html = `<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>从受力到结构件——电子产品结构设计入门</title>
+<title>结构设计入门——从电路板到产品</title>
 <style>
 :root { color-scheme: light dark; }
 body { margin: 0 auto; padding: 2rem 1.25rem 4rem; max-width: 46rem;
@@ -230,8 +230,8 @@ hr { border: none; border-top: 1px solid rgba(120, 110, 90, .3); margin: 3rem 0;
 </head>
 <body>
 <nav class="toc">
-<h1>从受力到结构件</h1>
-<p class="tagline">电子产品结构设计入门:从基本的力到打出第一套外壳</p>
+<h1>结构设计入门</h1>
+<p class="tagline">从电路板到产品:把电路板做成拿得住、装得拢、摔不坏的产品</p>
 ${toc}
 </nav>
 <main>
